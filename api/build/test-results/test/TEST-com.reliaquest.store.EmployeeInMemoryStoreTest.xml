@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.reliaquest.store.EmployeeInMemoryStoreTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2025-09-21T18:45:05" hostname="139528-P14S" time="0.021">
+  <properties/>
+  <testcase name="testGetHighestSalaryOfEmployees()" classname="com.reliaquest.store.EmployeeInMemoryStoreTest" time="0.008"/>
+  <testcase name="testFindById()" classname="com.reliaquest.store.EmployeeInMemoryStoreTest" time="0.001"/>
+  <testcase name="testFindByIdNotFound()" classname="com.reliaquest.store.EmployeeInMemoryStoreTest" time="0.003"/>
+  <testcase name="testGetByName()" classname="com.reliaquest.store.EmployeeInMemoryStoreTest" time="0.001"/>
+  <testcase name="testGetByNameNotFound()" classname="com.reliaquest.store.EmployeeInMemoryStoreTest" time="0.001"/>
+  <testcase name="testGetTopSalaried()" classname="com.reliaquest.store.EmployeeInMemoryStoreTest" time="0.002"/>
+  <testcase name="testGetByNameForSureName()" classname="com.reliaquest.store.EmployeeInMemoryStoreTest" time="0.001"/>
+  <system-out><![CDATA[2025-09-22T00:15:05.610+05:30  INFO 37244 --- [employee-api] [    Test worker] c.r.api.store.EmployeeInMemoryStore      : employee with uuid 2716b871-5bf5-41c9-af0a-91e6af31dc60 not found
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

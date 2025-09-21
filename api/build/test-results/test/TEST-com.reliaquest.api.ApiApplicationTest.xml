@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.reliaquest.api.ApiApplicationTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-21T18:45:04" hostname="139528-P14S" time="0.884">
+  <properties/>
+  <testcase name="someTest()" classname="com.reliaquest.api.ApiApplicationTest" time="0.884"/>
+  <system-out><![CDATA[00:15:02.852 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.reliaquest.api.ApiApplicationTest]: ApiApplicationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:15:02.971 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.reliaquest.api.ApiApplication for test class com.reliaquest.api.ApiApplicationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v3.2.10)
+
+2025-09-22T00:15:03.461+05:30  INFO 37244 --- [employee-api] [    Test worker] com.reliaquest.api.ApiApplicationTest    : Starting ApiApplicationTest using Java 17.0.11 with PID 37244 (started by adawkhar in C:\Data\Option\java-employee-challenge\api)
+2025-09-22T00:15:03.463+05:30  INFO 37244 --- [employee-api] [    Test worker] com.reliaquest.api.ApiApplicationTest    : No active profile set, falling back to 1 default profile: "default"
+2025-09-22T00:15:04.688+05:30  INFO 37244 --- [employee-api] [    Test worker] com.reliaquest.api.ApiApplicationTest    : Started ApiApplicationTest in 1.536 seconds (process running for 2.859)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
